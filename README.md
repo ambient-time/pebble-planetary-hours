@@ -105,10 +105,13 @@ TZ=America/Los_Angeles node test/fixtures.js 2026-09-06T06:12:00Z 37.7749 -122.4
 
 Those coordinates are a test fixture, not a fallback the face uses.
 
-`release/` holds the 0.1.0 and 0.1.1 packages, source archives and rebuild
-records. The screenshots in `evidence/` come from 0.1.1, before the
-rectangular layout changed to two columns. Build logs in earlier commits and
-the release archives contain absolute paths from the original build machine.
+`release/` retains sanitized rebuild summaries for 0.1.0 and 0.1.1. Generated
+PBWs, source ZIPs, checksums and raw rebuild logs are ignored. Packages need to
+be checked for embedded build paths before distribution as release assets.
+The screenshots and validation records in `evidence/` come from 0.1.1, before
+the rectangular layout changed to two columns; they do not validate 0.1.2.
+Earlier commits still contain build logs and archives with absolute paths
+from the original build machine.
 
 ## Message format
 

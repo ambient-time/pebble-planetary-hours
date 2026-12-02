@@ -2,3 +2,8 @@ build/
 .lock-waf_*
 __pycache__/
 *.pyc
+
+/release/*.pbw
+/release/*-source.zip
+/release/*rebuild.log
+/release/SHA256SUMS

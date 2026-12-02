@@ -4,7 +4,7 @@
 web clock. It is kept for provenance and numerical comparison; the Pebble
 watchface does not load it.
 
-Source SHA-256: `80c6dff4a2799a42e53ada54cb5de60cc29ed17368aa970c3ab2b4c5c368ea51`.
+Source SHA-256: `555e8aa2b80ce0629e93eb054e3f48ea5b65970c85d50b714705e9a0e89c44ba`.
 
 The native port keeps the 24 equal-angle sectors, the 52% inner radius, the
 seven planetary colors and symbols, Chaldean order, and the unequal division

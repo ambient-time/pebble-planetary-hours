@@ -4,7 +4,7 @@
   "pbwSHA256": "a964a040ffa8b0b42b6212dc2f4113ddaefa3e1621ac7b280d02b2a4f958b20f",
   "sdk": "4.33.1",
   "checkedAt": "2026-09-07T06:49:24.925392+00:00",
-  "buildDirectory": "/var/folders/kl/6kmp_kld6hx_70h5kqwb97k00000gn/T/planetary-hours-source-check-1vtjl57h/planetary-hours",
+  "buildDirectory": "<temporary-build-directory>/planetary-hours",
   "result": "passed",
   "hostChecks": "native sanitizer boundary checks, 907 solar/source checks, 20 phone scenarios and built-companion event checks",
   "platforms": {
